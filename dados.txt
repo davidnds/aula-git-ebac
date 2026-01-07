@@ -1,12 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
-
+-Primeiro Nome: David
+-Profissão: Montador de esquipamentos eletronicos
+-Cidade: São Paulo
+-O que faz nas horas vaga: Costumo estudar e jogar alguns jogos, maior parte do tempo tendo a estuda programação que é a minha area de interesse desde muito jovem.
+-Feedback sobre o curso Qualidade de Software: Tenho gostado bastante e tenho aprendido bastante, até agora o que eu m,ais gostei foi a qualidade das aulas e a facilidade de ensino que o professor tem, antes eu pensava que git e outras coisas que aprendi fosse um bicho de sete cabeças mas eu consegui aprender "facilmente".
+-Feedback sobre a plataforma de estudo da EBAC: A plataforma é bem fluida, nao costuma dar travamentos e nem lentidões, gosto muito do design e de como as coisas estao possicionadas na tela.
 Obrigado!!!
 
 
